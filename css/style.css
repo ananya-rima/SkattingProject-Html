@@ -1,0 +1,293 @@
+/* universal */
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+/* common-class */
+.container{
+    max-width: 1170px;
+    padding:0 15px;
+    margin:0 auto;
+    width:100%; 
+}
+.cmn-gap{
+    padding:60px 0;
+}
+p{
+    margin: 0 0 20px;
+    line-height: 1.2; 
+    
+}
+/* navbar start */
+.nav-link:hover{ 
+    background-color: red;
+    color:white !important;
+    border-radius: 25px;
+    padding:5 10px;
+ 
+}
+.nav-link.active{
+    color:white !important;
+    border-radius: 20px;
+
+}
+.nav-item{
+    font-size: larger;
+    padding: 10 25px;
+}
+/* navbar end */
+/* banner-section start */
+.banner-section{
+    display:flex;
+    min-height: 100vh;
+    align-items:center;
+    justify-content:center;
+    margin:0,-15px;
+}
+.skating-heading{
+max-width: 250px;
+word-wrap:wrap;
+}
+.read-more{
+    text-decoration: none;
+}
+/* .row{
+    margin:0,-15px;
+}  */
+.read-more:hover{
+    color:red !important;
+   }  
+.btn-outline-primary{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:white !important;
+     background-color: blue;
+    border:none;
+
+}
+.btn-outline-primary:hover{
+    background-color: red !important;
+    transition:0.3s ease-in-out;
+}
+/* about section start */
+.about-section{
+    margin:0,-15px;
+}
+.about-section {
+    background-image: url(../Image/about_bg.jpg);
+}
+.skating-school{
+    max-width: 250px;
+    word-wrap: wrap;
+}
+/* about section end */
+/* skating video section start */
+.skating-video-section{
+    margin:0,-15px;
+}
+/* skating video section end */
+/* skate shop section start */
+.shop{
+    margin:0,-15px;
+}
+.skate-shop{
+    max-width: 250px;
+    word-wrap: wrap;
+}
+.buy-now:hover{
+  color:red !important;
+}
+/* skate shop section end */
+
+/* testimonial section start */
+
+/* .testimonail-section{
+    margin:0,-15px;
+
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+} */
+ /* .testimonial-card {
+    border-radius: 15px;
+ }
+.testimonial-img{
+    width: 70px;
+    height: 70px;
+    border:2px solid white;
+    border-radius:50%; 
+    background-color:white;
+    margin-top: -80px;
+} */
+/* .testimonial-card {
+     padding-top:60px; 
+    border-radius:15px;;
+    position: relative;
+    text-align: center;
+     height: 100%;
+  }
+
+  .testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+     /* object-fit:contain;  */
+    /* border: 1px solid white;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+  }
+
+  .carousel-item {
+    padding-top:60px; /* space for avatar */
+
+
+     /* .card-red {
+      background-color: #e63946;
+      color: white;
+    } 
+
+    .card-white {
+      background-color: #fff;
+      color: black;
+    }  */
+    /* .custom-carousel-indicators {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        bottom: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+
+    .carousel-control-next,
+    .carousel-control-prev {
+      filter: invert(1);
+    }
+
+.container-testimonial{
+    background-color: rgb(47, 47, 205);
+  } */
+   /* .custom-btn{
+    height: 60px;
+    width:60px;
+    border-radius:50%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:white !important;
+     background-color: red;
+    border:none;
+     font-size: 20px;
+      cursor: pointer;
+      
+  }
+  .custom-btn:hover{
+    background-color: blue !important;
+    transition:0.3s ease-in-out;
+}  */
+  /* .btn1-outline-primary{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    color:white !important;
+     background-color: red;
+    border:none;
+
+}
+.btn1-outline-primary:hover{
+    background-color: blue !important;
+    transition:0.3s ease-in-out;
+} */
+
+
+ body{
+  overflow-x: hidden;
+}
+.testimonail-section {
+    /* margin: 0 -15px; */
+    /* min-height: 70vh; */
+    display: flex;
+    align-items: center;
+  }
+
+  .container-testimonial {
+    background-color: rgb(47, 47, 205);
+  }
+
+  .testimonial-card {
+    border-radius: 15px;
+    position: relative;
+    text-align: center;
+    padding-top: 60px;
+    
+  }
+
+  .testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 1px solid white;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+  }
+
+  .carousel-item {
+    padding-top: 60px;
+    min-height:500px;
+    display: flex;
+    align-items: center;
+  }
+
+  .custom-carousel-indicators {
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+  }
+
+  .custom-btn {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white !important;
+    background-color: red;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  .custom-btn:hover {
+    background-color: blue !important;
+    transition: 0.3s ease-in-out;
+  }
+
+/* testimonial section end */
+/* footer start */
+.html-design:hover{
+  color:red;
+  transition:0.3s ease;
+}
+.btn:hover{
+  color:blue;
+  transition:0.3s ease;
+}
+/* footer end */
